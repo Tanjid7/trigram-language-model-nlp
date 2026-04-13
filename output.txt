@@ -1,0 +1,11 @@
+=== Preprocessing ===
+Vocabulary size: 2946
+Total tokens:    20258
+ 
+=== Text Generation (Laplace Smoothing) ===
+Seed: the king
+Generated: the king miseries wept low dreamt best profession poet rul holiday councell countries daggers numbers tyrant blaze prisoner calculate exalted thanke be bathe puisant holiday tyber oakes arts security lordship
+ 
+=== Perplexity ===
+Test sentence: 'the king is dead'
+Perplexity: 2945.9991321086554
